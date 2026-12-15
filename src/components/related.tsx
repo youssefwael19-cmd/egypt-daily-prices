@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Card } from "./ui";
 
 export type RelatedLink = { href: string; label: string };
+
 export function RelatedLinks({
   links,
   title = "صفحات تانية تهمك",

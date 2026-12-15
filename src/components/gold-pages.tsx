@@ -246,9 +246,7 @@ export async function OuncePageView({ lead, explain }: { lead: string; explain: 
                   <th scope="row" className="whitespace-nowrap px-2 py-2 text-start text-[11.5px] font-semibold text-navy-700">
                     {row.date === today ? "النهاردة" : historyLabel(row.date)}
                   </th>
-                  <th scope="row" className="whitespace-nowrap px-2 py-2 text-start tabular-nums font-semibold text-navy-700">
-                    {money(row.usdPerOunce)}
-                  </th>
+                  <td className="px-2 py-2 text-end tabular-nums text-navy-700">{money(row.usdPerOunce)}</td>
                   <td className="px-2 py-2 text-end font-bold tabular-nums text-navy-900">
                     {money(dayGold!.ounceEgp)}
                   </td>
