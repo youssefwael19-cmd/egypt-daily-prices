@@ -8,6 +8,7 @@ import { goldPrices } from "@/lib/gold";
 import { weatherIcon, weatherText } from "@/lib/weather";
 
 export const revalidate = 900;
+
 export default async function HomePage() {
   const [rates, weather] = await Promise.all([getRates(), getWeather()]);
   const gold = goldPrices(rates.usdPerOunce, rates.egpPerUsd);
