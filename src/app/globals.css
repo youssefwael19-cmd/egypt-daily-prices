@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-cairo), "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+
+  --color-navy-50: #f4f7fb;
+  --color-navy-100: #e3eaf4;
+  --color-navy-200: #c8d5e7;
+  --color-navy-300: #9db2cd;
+  --color-navy-400: #6d88a9;
+  --color-navy-500: #4c678b;
+  --color-navy-600: #375076;
+  --color-navy-700: #24405f;
+  --color-navy-800: #162e49;
+  --color-navy-900: #0d2138;
+  --color-navy-950: #071628;
+
+  --color-gold-100: #fdf6e3;
+  --color-gold-200: #f9e7b8;
+  --color-gold-300: #f0d488;
+  --color-gold-400: #e3bc5a;
+  --color-gold-500: #d0a02f;
+  --color-gold-600: #ad821f;
+  --color-gold-700: #82611a;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-navy-50);
+    color: var(--color-navy-900);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
