@@ -296,7 +296,13 @@
             "min": 8
           }
         ]
-      },
+      }
+    ]
+  },
+  "extraWeather": {
+    "updatedAt": "2026-12-12T10:09:37.947Z",
+    "stale": false,
+    "cities": [
       {
         "id": "hurghada",
         "name": "الغردقة",
@@ -444,7 +450,7 @@
             "min": 8.8
           },
           {
-            "date": "2026-12-14",
+            "date": "2026-12-13",
             "code": 3,
             "max": 16.9,
             "min": 10.6
